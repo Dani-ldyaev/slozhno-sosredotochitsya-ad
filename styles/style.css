@@ -294,3 +294,20 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .header__theme-menu {
+    align-self: center;
+  }
+
+  .section-why,
+  .section-how,
+  .section-what {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .section-why > .articles-list,
+  .section-how__content {
+    grid-column: auto;
+  }
+}
