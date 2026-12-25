@@ -114,7 +114,7 @@
 }
 
 .shadow-decor {
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--text-shadow-color);
 }
 
 .header .page-title {
@@ -162,7 +162,7 @@
 
 .link {
   text-decoration: none;
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--text-shadow-color);
 }
 
 .link:hover {
@@ -200,11 +200,11 @@
 }
 
 .footer .shadow-decor {
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--text-shadow-color);
 }
 
 @media (min-width: 768px) {
-.header,
+  .header,
   .footer {
     min-block-size: 768px;
   }
@@ -228,7 +228,12 @@
 
   .section-why,
   .section-how {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section-why > .articles-list,
+  .section-how__content {
+    grid-column: span 2;
   }
 
   .section-what {
@@ -252,11 +257,21 @@
     gap: 20px;
   }
 
-  .gallery-list__item:nth-child(1) { grid-area: sunset; }
-  .gallery-list__item:nth-child(2) { grid-area: cream; }
-  .gallery-list__item:nth-child(3) { grid-area: tape; }
-  .gallery-list__item:nth-child(4) { grid-area: books; }
-  .gallery-list__item:nth-child(5) { grid-area: street; }
+  .gallery-list__item:nth-child(1) {
+    grid-area: sunset;
+  }
+  .gallery-list__item:nth-child(2) {
+    grid-area: cream;
+  }
+  .gallery-list__item:nth-child(3) {
+    grid-area: tape;
+  }
+  .gallery-list__item:nth-child(4) {
+    grid-area: books;
+  }
+  .gallery-list__item:nth-child(5) {
+    grid-area: street;
+  }
 
   .gallery-list__item {
     min-inline-size: 0;

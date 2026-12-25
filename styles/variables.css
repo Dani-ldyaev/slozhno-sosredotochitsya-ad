@@ -1,4 +1,5 @@
 :root {
+  --text-shadow-color: #ff0070;
   --title-decor-color: #000028;
   --page-bg: #000028;
   --page-image: url('../images/cover-image-dark.png');
@@ -13,7 +14,7 @@
   --text-size: 18px;
   --page-padding: 10px;
   --section-gap: 50px;
-  --title-size: clamp(3.75rem, 19vw, 7.5rem);
+  --title-size: clamp(7.25rem, 0.5625rem + 14.4531vw, 9.8125rem);
   color-scheme: dark;
 }
 
@@ -21,6 +22,5 @@
   :root {
     --page-padding: 20px;
     --section-gap: 80px;
-    --title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 }
